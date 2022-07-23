@@ -3,12 +3,12 @@
 The DNA molecules contain instructions a living entity requires to grow, develop and reproduce. These instructions are present inside each cell and are inherited from the parents to their offspring. in short; deoxyribonucleic acid (DNA) is the molecule that carries genetic information for the development and functioning of an organism. 
 
 
-#  __structure of DNA__ :ladder:
+#  __Structure of DNA__ :ladder:
 DNA is made of two linked strands that wind around each other to make a double helix structure. Each strand has a backbone made of alternating sugar (deoxyribose) and phosphate groups. Attached to each sugar is one of four bases: adenine (A), cytosine (C), guanine (G) or thymine (T). The two strands are connected by chemical bonds between the bases: adenine bonds with thymine, and cytosine bonds with guanine. The sequence of the bases along DNA’s backbone encodes biological information, such as the instructions for making a protein or RNA molecule. 
 
 ![DNA](https://user-images.githubusercontent.com/97890823/180596793-0d25e821-2aea-4468-9eba-183a301f6231.jpg)
 
-# __differences between DNA and RNA__ 
+# __Differences between DNA and RNA__ 
 
 | DNA | RNA |
 | ------------- | ------------- |
@@ -20,7 +20,9 @@ DNA is made of two linked strands that wind around each other to make a double h
 | DNA replicates on its own, it is self-replicating.  | RNA does not replicate on its own. It is synthesized from DNA when required  |
 | The base pairing is as follows: GC (Guanine pairs with Cytosine) A-T (Adenine pairs with Thymine).  | The base pairing is as follows: GC (Guanine pairs with Cytosine) A-U (Adenine pairs with Uracil).  |
 
-# __amino acids__
+# __Amino acids__
+
+There are a total of 20 alpha amino acids that are commonly incorporated into protein structures. The different R-groups have different characteristics based on the nature of atoms incorporated into the functional groups.
 
 | Left-aligned | Center-aligned | Right-aligned |
 | :---         |     :---:      |          ---: |
@@ -43,3 +45,17 @@ DNA is made of two linked strands that wind around each other to make a double h
 | tryptophan   | trp     | W    |
 | tyrosine    | tyr       | Y     |
 | valine   | val     | V   |
+
+## __The genetic code and code table__
+
+Cells decode mRNAs by reading their nucleotides in groups of three, called codons. Here are some features of codons:
+Most codons specify an amino acid:
+1. Three "stop" codons mark the end of a protein 
+2. One "start" codon, AUG, marks the beginning of a protein and also encodes the amino acid methionine
+3. Codons in an mRNA are read during translation, beginning with a start codon and continuing until a stop codon is reached. 
+
+![Codon-Definition-Function-and-Mechanism-I-Research-Tweet](https://user-images.githubusercontent.com/97890823/180600258-bce25f79-eb34-485e-818a-f570913c4cf8.jpg)
+
+# __ The central dogma of cellular and molecular biology__
+
+
