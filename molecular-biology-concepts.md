@@ -56,6 +56,6 @@ Most codons specify an amino acid:
 
 ![Codon-Definition-Function-and-Mechanism-I-Research-Tweet](https://user-images.githubusercontent.com/97890823/180600258-bce25f79-eb34-485e-818a-f570913c4cf8.jpg)
 
-# __ The central dogma of cellular and molecular biology__
+# __The central dogma of cellular and molecular biology__
 
 
