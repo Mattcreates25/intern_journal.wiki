@@ -1,6 +1,6 @@
 # **What is DNA** :dna:
 
-Deoxyribonucleic acid (DNA) is the molecule that carries genetic information for the development and functioning of an organism.
+The DNA molecules contain instructions a living entity requires to grow, develop and reproduce. These instructions are present inside each cell and are inherited from the parents to their offspring. in short; deoxyribonucleic acid (DNA) is the molecule that carries genetic information for the development and functioning of an organism. 
 
 
 #  __structure of DNA__ :ladder:
@@ -20,3 +20,26 @@ DNA is made of two linked strands that wind around each other to make a double h
 | DNA replicates on its own, it is self-replicating.  | RNA does not replicate on its own. It is synthesized from DNA when required  |
 | The base pairing is as follows: GC (Guanine pairs with Cytosine) A-T (Adenine pairs with Thymine).  | The base pairing is as follows: GC (Guanine pairs with Cytosine) A-U (Adenine pairs with Uracil).  |
 
+# __amino acids__
+
+| Left-aligned | Center-aligned | Right-aligned |
+| :---         |     :---:      |          ---: |
+| alanine  | Ala     | A    |
+| arginine     | Arg       | R      |
+| aspartic acid   | Asp     | D    |
+| cysteine     | Cys       | C      |
+| glutamic acid   | Glu     | E    |
+| glycine     | Gly      |  G     |
+| glutamine   | Gln     | Q    |
+| histidine    | His       | H      |
+| isoleucine   | Ile     | I   |
+| leucine   | leu      | L      |
+| lysine   |  lys    | K   |
+| methionine     | met       | M      |
+| phenylalanine   | phe     | F    |
+| proline     | pro       | P      |
+| serine   | ser     | S    | 
+| threonine     | thr       |   T    |
+| tryptophan   | trp     | W    |
+| tyrosine    | tyr       | Y     |
+| valine   | val     | V   |
